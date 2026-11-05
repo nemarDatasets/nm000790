@@ -1,4 +1,4 @@
-# Hemodynamic responses link individual differences in informational masking to the vicinity of superior temporal gyrus (fNIRS)
+# fNIRS of informational masking in speech perception in adults (Zhang et al. 2021)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
@@ -50,3 +50,10 @@ Suppressing unwanted background sound is crucial for aural communication. A part
 - 644 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
 - Homer s is empty; events are the rising edges of the analog trigger rows aux 1 and aux 2 of the .mat aux matrix (SD.auxChannels 'Trig Stim 1'; pulses of about 2.9 V on a 0.04-0.06 V baseline, threshold 1.5 V; 17 and 6 pulses per file in the 5 files inspected; aux rows 3-8 stay below 0.1 V). The release does not label the two rows; trial_type aux1/aux2 is the row, not the condition.
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/dryad_10.5061_dryad.gxd2547m6/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check OK; channel layout CONSISTENT, 5 outlier recordings.
+- sourcedata/paper/10.3389_fnins.2021.675326.pdf: open-access PDF of the paper (CC-BY).

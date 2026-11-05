@@ -1,0 +1,11 @@
+# code/ of this private NEMAR copy
+
+- conversion/scripts/: the fnirs_bids converter exactly as it was at commit fc1fc6c232 (the commit that wrote this tree; GeneratedBy in dataset_description.json), with this dataset's config (conversion/scripts/fnirs_bids/configs/dryad_10_5061_dryad_gxd2547m6.json when one was used).
+- conversion/inputs/: the census/plan records the converter reads for this dataset (file list, formats, metadata).
+- conversion/run.sh: re-runs the conversion from sourcedata/dryad_10.5061_dryad.gxd2547m6/ into a new directory (python + requirements.txt).
+- pipeline/: gate, load-check, deposit, QC and enrich scripts used by the campaign.
+- review/: the code review of this conversion, its fix verification, gate report, load check and deposit verification.
+- qc/: unit check (units.json) and channel-distribution check (channels.json, recordings.tsv, PNG plots); see qc/README.
+- processing/: config.py (MNE-BIDS-Pipeline-style settings) + fnirs_pipeline.py: one-command processing into derivatives/.
+- summary.json: conversion summary written by the converter.
+- Left out by the privacy screen (10 files): code/conversion/scripts/fnirs_bids/convert.py (forbidden_token); code/conversion/scripts/fnirs500/census.py (forbidden_token); code/conversion/scripts/fnirs500/download.py (forbidden_token); code/conversion/scripts/fnirs500/open_containers.py (forbidden_token); code/conversion/scripts/fnirs500/verify.py (forbidden_token); code/conversion/scripts/fnirs500/zenodo_probe.py (forbidden_token); code/pipeline/enrich.py (forbidden_token); code/review/dryad_10_5061_dryad_gxd2547m6.md (forbidden_token); code/review/conv_subject_map.tsv (forbidden_token); code/conversion/inputs/census_measure.json (forbidden_token)

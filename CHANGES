@@ -1,0 +1,10 @@
+1.0.1
+  - sourcedata/ added: the original release files exactly as downloaded (2 files, 9,936 bytes; 2 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
+  - code/ added: converter snapshot fc1fc6c232, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
+  - sourcedata/paper/ added: open-access PDF of the paper (licence CC-BY, see paper/LICENSE.txt).
+  - code/qc/ added: unit check OK; channel layout CONSISTENT, 5 outlier recordings.
+  - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
+  - Name changed to "fNIRS of informational masking in speech perception in adults (Zhang et al. 2021)" (was "Hemodynamic responses link individual differences in informational masking to the vicinity of superior temporal gyrus (fNIRS)").
+
+1.0.0
+  - Initial private NEMAR copy.

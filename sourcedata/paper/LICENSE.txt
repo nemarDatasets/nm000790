@@ -1,0 +1,9 @@
+Paper: Hemodynamic Responses Link Individual Differences in Informational Masking to the Vicinity of Superior Temporal Gyrus
+DOI: https://doi.org/10.3389/fnins.2021.675326
+Journal / year: Frontiers in Neuroscience 2021
+File: 10.3389_fnins.2021.675326.pdf (sha256 ab1ef476eea62879442482ac3fe87817ae03d0942804ef117cbfd3f52c18b5f9, 1356405 bytes)
+Downloaded from: https://www.frontiersin.org/articles/10.3389/fnins.2021.675326/pdf (final URL https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2021.675326/pdf)
+Version: publishedVersion
+Licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
+Source of the licence statement: OpenAlex work https://openalex.org/W3186130764 location https://doi.org/10.3389/fnins.2021.675326 field "license" = 'cc-by'; retrieved 2026-11-05T11:13:22Z.
+The PDF is included unchanged. Please cite the paper; the licence terms above apply to this file.

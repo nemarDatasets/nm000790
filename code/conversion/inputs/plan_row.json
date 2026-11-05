@@ -1,0 +1,18 @@
+{
+ "id": "dryad_10_5061_dryad_gxd2547m6",
+ "cid": "dryad:10.5061/dryad.gxd2547m6",
+ "decision": "convert",
+ "reason": "",
+ "family": "table",
+ "fam_order": "4",
+ "hours": "10.16",
+ "participants": "unknown",
+ "format": "generic:mat",
+ "device": "unknown",
+ "licence": "CC0-1.0",
+ "size_gb": "2.32",
+ "n_files": "4",
+ "bids_compliant": "no",
+ "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/dryad/10.5061_dryad.gxd2547m6",
+ "title": "Hemodynamic responses link individual differences in informational masking to the vicinity of superior temporal gyrus"
+}
