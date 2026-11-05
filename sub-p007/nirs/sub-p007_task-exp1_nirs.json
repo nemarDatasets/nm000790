@@ -1,0 +1,9 @@
+{
+  "TaskName": "exp1",
+  "SamplingFrequency": 50.0,
+  "NIRSChannelCount": 40,
+  "NIRSSourceOptodeCount": 6,
+  "NIRSDetectorOptodeCount": 16,
+  "RecordingDuration": 1557.0,
+  "RecordingType": "continuous"
+}
