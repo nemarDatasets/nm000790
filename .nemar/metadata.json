@@ -1,0 +1,90 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Zhang, Min": {},
+    "Alamatsaz, Nima": {
+      "orcid": "0000-0003-3374-3663",
+      "affiliations": [
+        {
+          "name": "New Jersey Institute of Technology",
+          "identifier": "https://ror.org/05e74xb87",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Ihlefeld, Antje": {
+      "orcid": "0000-0001-7185-5848",
+      "affiliations": [
+        {
+          "name": "New Jersey Institute of Technology",
+          "identifier": "https://ror.org/05e74xb87",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5061/dryad.gxd2547m6",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.3389/fnins.2021.675326",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000790",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000790",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Hemodynamic responses link individual differences in informational masking to the vicinity of superior temporal gyrus (fNIRS)",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "575 MB (29 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from listeners performing auditory tasks designed to probe informational masking, a type of background-sound interference that disrupts communication. The study links individual differences in informational masking to hemodynamic responses near the superior temporal gyrus. This copy is a BIDS-NIRS (SNIRF) conversion of the public Dryad release, covering 27 subjects and 28 recordings across two tasks (exp1, exp2).",
+  "methods_description": "Continuous-wave fNIRS was recorded and the raw Homer-format intensity data were converted to SNIRF 1.1 without filtering or resampling. Events were derived from rising edges of analog trigger channels. Probe layouts are flat 2-D coordinates, and the paper reports 16 deep and 4 shallow source-detector pairs.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "informational masking"
+    },
+    {
+      "term": "superior temporal gyrus"
+    },
+    {
+      "term": "auditory perception"
+    },
+    {
+      "term": "hemodynamic response"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    }
+  ],
+  "source_hash": "2c9d73c3d7895c0cd93e61be4ba0e555927a8745bac0eb07cb84c27fe115f1d8"
+}
