@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS of informational masking in speech perception in adults (Zhang et al. 2021)",
-  "description": "This dataset contains continuous-wave fNIRS recordings from adult listeners performing speech perception tasks designed to probe informational masking, the interference of background sound with understanding a target talker. The data were collected to relate individual differences in informational masking to hemodynamic responses near the superior temporal gyrus. This copy is a BIDS-NIRS (SNIRF) conversion of the public Dryad release, with 28 recordings from 27 subjects across two tasks (exp1, exp2).",
-  "methods_description": "Continuous-wave fNIRS amplitude data were recorded with deep and shallow source-detector pairs. The original Homer-format MATLAB files were converted to SNIRF without filtering or resampling. Events were derived from rising edges of analog trigger channels.",
+  "description": "This dataset contains continuous-wave fNIRS recordings from adult listeners performing keyword detection in speech under informational masking, using speech and noise maskers across two experiments. It was collected to link individual differences in informational masking to hemodynamic responses near the superior temporal gyrus. The release is a BIDS-NIRS (SNIRF) conversion of the public Dryad deposit, covering 27 subjects and 28 recordings.",
+  "methods_description": "Recordings used a TechEn CW6 continuous-wave system with 4 sources and 16 detectors (16 deep and 4 shallow channels) at 690 and 830 nm, sampled at 50 Hz. Participants performed keyword detection in speech against speech or noise maskers in two experiments (exp1, exp2). Events were derived from analog trigger rows.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -43,12 +43,10 @@
       "term": "superior temporal gyrus"
     },
     {
-      "term": "Auditory Perception",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001307"
+      "term": "auditory attention"
     },
     {
-      "term": "hemodynamic responses"
+      "term": "hemodynamic response"
     }
   ],
   "related_identifiers": [
@@ -71,6 +69,11 @@
       "identifier": "https://nemar.org/dataset/nm000790",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1101/2020.08.21.261222",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -93,5 +96,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "6d8e798e0826a0073f76b79c8728fbb1e57f9526b37ee5847d203e40fef3a9b1"
+  "source_hash": "798ee65738a5f6afc7f4c8b4412620f6a5fc20238fa0abc2504d9228645126ec"
 }
