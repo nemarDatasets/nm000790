@@ -11,7 +11,8 @@
   "ReferencesAndLinks": [
     "https://doi.org/10.5061/dryad.gxd2547m6",
     "https://datadryad.org/dataset/doi:10.5061/dryad.gxd2547m6",
-    "https://doi.org/10.3389/fnins.2021.675326"
+    "https://doi.org/10.3389/fnins.2021.675326",
+    "https://doi.org/10.1101/2020.08.21.261222"
   ],
   "GeneratedBy": [
     {
@@ -27,5 +28,8 @@
       "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.gxd2547m6"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3389/fnins.2021.675326)."
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3389/fnins.2021.675326).",
+  "EthicsApprovals": [
+    "The studies involving human participants were reviewed and approved by Institutional Review Board of the New Jersey Institute of Technology."
+  ]
 }

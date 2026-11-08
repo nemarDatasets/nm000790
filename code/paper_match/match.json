@@ -1,0 +1,352 @@
+{
+ "nm": "nm000790",
+ "written_utc": "2026-11-08T16:58:27Z",
+ "matched_against": {
+  "repo": "nemarDatasets/nm000790",
+  "branch": "main",
+  "sha": "618f722976bbe7eca1ae5628439806ebfdda8231",
+  "commit_date": "2026-11-05T15:23:01+00:00",
+  "commit_subject": "Update NEMAR metadata (pipeline: validated) [skip ci]",
+  "cloned_utc": "2026-11-08T15:41:28Z",
+  "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"
+ },
+ "document": {
+  "k": 1,
+  "doi": "10.1101/2020.08.21.261222",
+  "title": "Hemodynamic Responses Link Individual Differences in Informational Masking to the Vicinity of Superior Temporal Gyrus",
+  "source_kind": "NCBI PMC efetch (OA JATS)",
+  "source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8339305",
+  "indexed_text": "text/nm000790__1.txt",
+  "kind": "preprint",
+  "first_author": "Min Zhang",
+  "year": 2021,
+  "licence_of_this_copy": "creativecommons.org/licenses/by/4.0/"
+ },
+ "association": {
+  "verdict": "confirmed",
+  "evidence": [
+   {
+    "what": "data statement",
+    "paper": "Dryad gxd2547m6 IsCitedBy doi:10.3389/fnins.2021.675326; paper says raw data available from the authors",
+    "deposit": "ReferencesAndLinks doi:10.5061/dryad.gxd2547m6 and doi:10.3389/fnins.2021.675326",
+    "quote": "While participants were engaged in the task, hemodynamic responses near the caudal inferior frontal sulcus and superior temporal gyrus were recorded on both sides of the head. For details please see manuscript.",
+    "location": "record > description (Methods)",
+    "source": "https://api.datacite.org/dois/10.5061%2Fdryad.gxd2547m6 [repository record (DataCite / repository API); paper doi:10.5061/dryad.gxd2547m6; record > description (Methods), paragraph 5 of text/nm000790__9.txt]"
+   },
+   {
+    "what": "N",
+    "paper": "14 participants in each of two fNIRS experiments (40 recruited incl. 11 behavioural pilot)",
+    "deposit": "27 sub-* folders, 28 recordings (exp1 14, exp2 14)",
+    "quote": "Our sample size (14 participants for each of the two fNIRS experiments and 11 participants for a behavioral pilot control)",
+    "location": "4. Methods and Materials > 4.1. Participants",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8339305 [NCBI PMC efetch (OA JATS); paper doi:10.1101/2020.08.21.261222; 4. Methods and Materials > 4.1. Participants, paragraph 97 of text/nm000790__1.txt]"
+   },
+   {
+    "what": "task",
+    "paper": "keyword detection in speech vs noise maskers (informational masking), experiments 1 and 2",
+    "deposit": "TaskName exp1, exp2",
+    "quote": "Normally hearing participants were tasked to detect the presence of keyword.",
+    "location": "record > description (Methods)",
+    "source": "https://api.datacite.org/dois/10.5061%2Fdryad.gxd2547m6 [repository record (DataCite / repository API); paper doi:10.5061/dryad.gxd2547m6; record > description (Methods), paragraph 5 of text/nm000790__9.txt]"
+   },
+   {
+    "what": "device",
+    "paper": "TechEn CW6, 4 sources x 16 detectors, 690/830 nm, 50 Hz, 16 deep + 4 shallow channels",
+    "deposit": "6 src, 16 det, 20 pairs, 690/830 nominal, 50 Hz",
+    "quote": "Hemodynamic traces were recorded with a 4-source and 16-detector continuous-wave fNIRS system (690 and 830 nm optical wavelengths, 50 Hz sampling frequency; CW6, TechEn Inc.).",
+    "location": "4. Methods and Materials > 4.9. Recording Setup for fNIRS",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8339305 [NCBI PMC efetch (OA JATS); paper doi:10.1101/2020.08.21.261222; 4. Methods and Materials > 4.9. Recording Setup for fNIRS, paragraph 115 of text/nm000790__1.txt]"
+   },
+   {
+    "what": "authors",
+    "paper": "Zhang M., Alamatsaz N., Ihlefeld A. (NJIT)",
+    "deposit": "Authors: Zhang, Min; Alamatsaz, Nima; Ihlefeld, Antje"
+   },
+   {
+    "what": "dates",
+    "paper": "bioRxiv 2020; Frontiers in Neuroscience 2021",
+    "deposit": "Dryad v2 2021"
+   }
+  ],
+  "note": "deposit probe has 6 sources where the paper states 4 (time-multiplexed detectors serve as short or deep channels); raw data wins"
+ },
+ "fields": [
+  {
+   "fact": "device.make",
+   "deposit": null,
+   "paper": {
+    "value": "TechEn",
+    "quote": "Hemodynamic traces were recorded with a 4-source and 16-detector continuous-wave fNIRS system (690 and 830 nm optical wavelengths, 50 Hz sampling frequency; CW6, TechEn Inc.).",
+    "location": "4. Methods and Materials > 4.9. Recording Setup for fNIRS",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8339305 [NCBI PMC efetch (OA JATS); paper doi:10.1101/2020.08.21.261222; 4. Methods and Materials > 4.9. Recording Setup for fNIRS, paragraph 115 of text/nm000790__1.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "device.model",
+   "deposit": null,
+   "paper": {
+    "value": "CW6",
+    "quote": "Hemodynamic traces were recorded with a 4-source and 16-detector continuous-wave fNIRS system (690 and 830 nm optical wavelengths, 50 Hz sampling frequency; CW6, TechEn Inc.).",
+    "location": "4. Methods and Materials > 4.9. Recording Setup for fNIRS",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8339305 [NCBI PMC efetch (OA JATS); paper doi:10.1101/2020.08.21.261222; 4. Methods and Materials > 4.9. Recording Setup for fNIRS, paragraph 115 of text/nm000790__1.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "device.wavelengths_nm",
+   "deposit": {
+    "value": [
+     690,
+     830
+    ],
+    "file": "sub-p001/nirs/sub-p001_task-exp1_channels.tsv (wavelength_nominal column)"
+   },
+   "paper": {
+    "value": [
+     690,
+     830
+    ],
+    "quote": "Hemodynamic traces were recorded with a 4-source and 16-detector continuous-wave fNIRS system (690 and 830 nm optical wavelengths, 50 Hz sampling frequency; CW6, TechEn Inc.).",
+    "location": "4. Methods and Materials > 4.9. Recording Setup for fNIRS",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8339305 [NCBI PMC efetch (OA JATS); paper doi:10.1101/2020.08.21.261222; 4. Methods and Materials > 4.9. Recording Setup for fNIRS, paragraph 115 of text/nm000790__1.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "device.sampling_rate_hz",
+   "deposit": {
+    "value": 50.0,
+    "file": "sub-p001/nirs/sub-p001_task-exp1_nirs.json (SamplingFrequency; 1 distinct value(s) over 28 sidecars)"
+   },
+   "paper": {
+    "value": 50,
+    "quote": "Hemodynamic traces were recorded with a 4-source and 16-detector continuous-wave fNIRS system (690 and 830 nm optical wavelengths, 50 Hz sampling frequency; CW6, TechEn Inc.).",
+    "location": "4. Methods and Materials > 4.9. Recording Setup for fNIRS",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8339305 [NCBI PMC efetch (OA JATS); paper doi:10.1101/2020.08.21.261222; 4. Methods and Materials > 4.9. Recording Setup for fNIRS, paragraph 115 of text/nm000790__1.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.n_sources",
+   "deposit": {
+    "value": 6,
+    "file": "sub-p001/nirs/sub-p001_task-exp1_nirs.json (NIRSSourceOptodeCount; 1 distinct value(s) over 28 sidecars)"
+   },
+   "paper": {
+    "value": 4,
+    "quote": "Hemodynamic traces were recorded with a 4-source and 16-detector continuous-wave fNIRS system",
+    "location": "4. Methods and Materials > 4.9. Recording Setup for fNIRS",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8339305 [NCBI PMC efetch (OA JATS); paper doi:10.1101/2020.08.21.261222; 4. Methods and Materials > 4.9. Recording Setup for fNIRS, paragraph 115 of text/nm000790__1.txt]"
+   },
+   "verdict": "disagree",
+   "note": "2 sources and 8 detectors per side"
+  },
+  {
+   "fact": "placement.n_detectors",
+   "deposit": {
+    "value": 16,
+    "file": "sub-p001/nirs/sub-p001_task-exp1_nirs.json (NIRSDetectorOptodeCount; 1 distinct value(s) over 28 sidecars)"
+   },
+   "paper": {
+    "value": 16,
+    "quote": "Hemodynamic traces were recorded with a 4-source and 16-detector continuous-wave fNIRS system",
+    "location": "4. Methods and Materials > 4.9. Recording Setup for fNIRS",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8339305 [NCBI PMC efetch (OA JATS); paper doi:10.1101/2020.08.21.261222; 4. Methods and Materials > 4.9. Recording Setup for fNIRS, paragraph 115 of text/nm000790__1.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.n_channels",
+   "deposit": {
+    "value": 20,
+    "file": "sub-p001/nirs/sub-p001_task-exp1_channels.tsv and the other *_channels.tsv (distinct source-detector pairs per file)"
+   },
+   "paper": {
+    "value": 16,
+    "quote": "at each of the 16 deep and four shallow source-detector channels",
+    "location": "4. Methods and Materials > 4.10. Signal Processing of the fNIRS Traces",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8339305 [NCBI PMC efetch (OA JATS); paper doi:10.1101/2020.08.21.261222; 4. Methods and Materials > 4.10. Signal Processing of the fNIRS Traces, paragraph 116 of text/nm000790__1.txt]"
+   },
+   "verdict": "disagree",
+   "note": "16 deep + 4 shallow reference channels (20 in total)"
+  },
+  {
+   "fact": "placement.sd_distance_mm",
+   "deposit": null,
+   "paper": {
+    "value": [
+     30,
+     15
+    ],
+    "quote": "Source-detector pairs of deep recording channels are separated by 3 cm (solid lines in the bottom insert). || Source-detector pairs of reference channels are separated by 1.5 cm (dashed lines in the bottom insert).",
+    "location": "2. Results > 2.1. Experiment 1 > caption",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8339305 [NCBI PMC efetch (OA JATS); paper doi:10.1101/2020.08.21.261222; 2. Results > 2.1. Experiment 1 > caption, paragraph 11 of text/nm000790__1.txt]"
+   },
+   "verdict": "fill",
+   "note": "3 cm deep channels, 1.5 cm shallow reference channels"
+  },
+  {
+   "fact": "placement.holder",
+   "deposit": null,
+   "paper": {
+    "value": "custom-built head cap with adjustable straps",
+    "quote": "A custom-built head cap, fitted to the listener's head via adjustable straps, embedded the optodes and held them in place.",
+    "location": "4. Methods and Materials > 4.9. Recording Setup for fNIRS",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8339305 [NCBI PMC efetch (OA JATS); paper doi:10.1101/2020.08.21.261222; 4. Methods and Materials > 4.9. Recording Setup for fNIRS, paragraph 114 of text/nm000790__1.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.regions",
+   "deposit": null,
+   "paper": {
+    "value": [
+     "caudal inferior frontal sulcus (bilateral)",
+     "superior temporal gyrus (bilateral)"
+    ],
+    "quote": "was used to place the optodes above the left and right cIFS and STG, referenced to standardized brain coordinates (Talairach Atlas; Lancaster et al., 2000)",
+    "location": "4. Methods and Materials > 4.9. Recording Setup for fNIRS",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8339305 [NCBI PMC efetch (OA JATS); paper doi:10.1101/2020.08.21.261222; 4. Methods and Materials > 4.9. Recording Setup for fNIRS, paragraph 114 of text/nm000790__1.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.digitizer",
+   "deposit": null,
+   "paper": {
+    "value": "Brainsight 2.0 (Rogue Research), camera-based 3D tracking and pointer",
+    "quote": "A camera-based 3D-location tracking and pointer tool system (Brainsight 2.0 software and hardware by Rogue Research Inc., Canada) was used to place the optodes",
+    "location": "4. Methods and Materials > 4.9. Recording Setup for fNIRS",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8339305 [NCBI PMC efetch (OA JATS); paper doi:10.1101/2020.08.21.261222; 4. Methods and Materials > 4.9. Recording Setup for fNIRS, paragraph 114 of text/nm000790__1.txt]"
+   },
+   "verdict": "fill",
+   "note": "used to guide optode placement over the ROIs; storage of individual positions not stated"
+  },
+  {
+   "fact": "device.short_separation",
+   "deposit": null,
+   "paper": {
+    "value": "yes",
+    "quote": "one short separation channel with a source-detector distance of 1.5 cm",
+    "location": "4. Methods and Materials > 4.9. Recording Setup for fNIRS",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8339305 [NCBI PMC efetch (OA JATS); paper doi:10.1101/2020.08.21.261222; 4. Methods and Materials > 4.9. Recording Setup for fNIRS, paragraph 115 of text/nm000790__1.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "device.n_short",
+   "deposit": null,
+   "paper": {
+    "value": 4,
+    "quote": "at each of the 16 deep and four shallow source-detector channels",
+    "location": "4. Methods and Materials > 4.10. Signal Processing of the fNIRS Traces",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8339305 [NCBI PMC efetch (OA JATS); paper doi:10.1101/2020.08.21.261222; 4. Methods and Materials > 4.10. Signal Processing of the fNIRS Traces, paragraph 116 of text/nm000790__1.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "device.short_distance_mm",
+   "deposit": null,
+   "paper": {
+    "value": 15,
+    "quote": "one short separation channel with a source-detector distance of 1.5 cm",
+    "location": "4. Methods and Materials > 4.9. Recording Setup for fNIRS",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8339305 [NCBI PMC efetch (OA JATS); paper doi:10.1101/2020.08.21.261222; 4. Methods and Materials > 4.9. Recording Setup for fNIRS, paragraph 115 of text/nm000790__1.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.n",
+   "deposit": {
+    "value": 27,
+    "file": "sub-* folders (27); participants.tsv rows 27"
+   },
+   "paper": {
+    "value": {
+     "experiment_1": 14,
+     "experiment_2": 14
+    },
+    "quote": "Our sample size (14 participants for each of the two fNIRS experiments and 11 participants for a behavioral pilot control)",
+    "location": "4. Methods and Materials > 4.1. Participants",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8339305 [NCBI PMC efetch (OA JATS); paper doi:10.1101/2020.08.21.261222; 4. Methods and Materials > 4.1. Participants, paragraph 97 of text/nm000790__1.txt]"
+   },
+   "verdict": "disagree",
+   "note": "14 per fNIRS experiment; 40 listeners recruited in total including 11 behavioural-pilot participants; overlap between the two fNIRS groups not stated (deposit: 27 subjects, 28 recordings)"
+  },
+  {
+   "fact": "participants.age_range",
+   "deposit": null,
+   "paper": {
+    "value": [
+     19,
+     25
+    ],
+    "quote": "In total, we recruited 40 paid listeners, who were right-handed native speakers of English, and between 19 and 25 years old (17 females).",
+    "location": "4. Methods and Materials > 4.1. Participants",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8339305 [NCBI PMC efetch (OA JATS); paper doi:10.1101/2020.08.21.261222; 4. Methods and Materials > 4.1. Participants, paragraph 97 of text/nm000790__1.txt]"
+   },
+   "verdict": "fill",
+   "note": "range for all 40 recruited listeners"
+  },
+  {
+   "fact": "participants.age_unit",
+   "deposit": null,
+   "paper": {
+    "value": "years",
+    "quote": "In total, we recruited 40 paid listeners, who were right-handed native speakers of English, and between 19 and 25 years old (17 females).",
+    "location": "4. Methods and Materials > 4.1. Participants",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8339305 [NCBI PMC efetch (OA JATS); paper doi:10.1101/2020.08.21.261222; 4. Methods and Materials > 4.1. Participants, paragraph 97 of text/nm000790__1.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.population",
+   "deposit": null,
+   "paper": {
+    "value": "adults (normal hearing, right-handed native English speakers)",
+    "quote": "In total, we recruited 40 paid listeners, who were right-handed native speakers of English, and between 19 and 25 years old (17 females).",
+    "location": "4. Methods and Materials > 4.1. Participants",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8339305 [NCBI PMC efetch (OA JATS); paper doi:10.1101/2020.08.21.261222; 4. Methods and Materials > 4.1. Participants, paragraph 97 of text/nm000790__1.txt]"
+   },
+   "verdict": "fill"
+  }
+ ],
+ "ethics": {
+  "committee": {
+   "value": "Institutional Review Board of the New Jersey Institute of Technology",
+   "quote": "The studies involving human participants were reviewed and approved by Institutional Review Board of the New Jersey Institute of Technology.",
+   "location": "Ethics Statement",
+   "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8339305 [NCBI PMC efetch (OA JATS); paper doi:10.1101/2020.08.21.261222; Ethics Statement, paragraph 120 of text/nm000790__1.txt]"
+  },
+  "protocol_number": null,
+  "consent": {
+   "value": "written informed consent",
+   "quote": "All listeners gave written informed consent prior to participating in the study.",
+   "location": "4. Methods and Materials > 4.1. Participants",
+   "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8339305 [NCBI PMC efetch (OA JATS); paper doi:10.1101/2020.08.21.261222; 4. Methods and Materials > 4.1. Participants, paragraph 97 of text/nm000790__1.txt]"
+  }
+ },
+ "name_check": {
+  "name": "fNIRS of informational masking in speech perception in adults (Zhang et al. 2021)",
+  "parsed": {
+   "surname": "Zhang",
+   "year": 2021
+  },
+  "document_first_author": "Min Zhang",
+  "document_year": 2021,
+  "mismatches": []
+ },
+ "_paperenrich": {
+  "written_by": "paperenrich writer lane (subagent 9150a19c)",
+  "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
+  "withheld_paths": [],
+  "copy_licence": "CC-BY",
+  "quotes": "as matched",
+  "NIRSPlacementScheme_rule": {
+   "class": "none",
+   "why": "no placement facts"
+  },
+  "cap_rule": "stated by the paper (facts-lane placement.holder)"
+ }
+}

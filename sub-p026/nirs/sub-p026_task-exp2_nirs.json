@@ -5,5 +5,8 @@
   "NIRSSourceOptodeCount": 6,
   "NIRSDetectorOptodeCount": 16,
   "RecordingDuration": 1413.0,
-  "RecordingType": "continuous"
+  "RecordingType": "continuous",
+  "Manufacturer": "TechEn",
+  "ManufacturersModelName": "CW6",
+  "CapManufacturersModelName": "custom"
 }
