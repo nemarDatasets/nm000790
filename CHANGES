@@ -1,3 +1,7 @@
+1.0.3
+  - Track 2 enrichment (Bruno 2026-11-09), missing values only: nothing already in the deposit was changed.
+  - dataset_description.json: Funding added (2 entries), copied verbatim (funder and award) from the DataCite record of the source dataset (doi:10.5061/dryad.gxd2547m6).
+
 1.0.2
   - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 618f722976bb; MATCH.md: fact by fact, deposit value, preprint value, verdict, quote, source/page) and the README section "Paper and verification".
   - sourcedata/paper/ added: 10.1101_20200821.261222.txt (CC-BY).
