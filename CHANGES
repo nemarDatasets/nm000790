@@ -1,3 +1,6 @@
+1.0.5
+  - README Known issues: observed HbO scale after a Beer-Lambert conversion with the stored distances (no unit error found against the source; values unchanged).
+
 1.0.4
   - Track 2 wave DCE enrichment (Bruno 2026-11-11), additions only: nothing already in the deposit was changed.
   - 2 events.json file(s): Levels of the "trial_type" column added (4 code(s)); existing Levels kept.
