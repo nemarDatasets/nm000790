@@ -1,3 +1,6 @@
+1.0.6
+  - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
+
 1.0.5
   - README Known issues: observed HbO scale after a Beer-Lambert conversion with the stored distances (no unit error found against the source; values unchanged).
 

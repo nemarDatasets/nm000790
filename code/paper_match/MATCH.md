@@ -2,7 +2,7 @@
 
 - Preprint: Min Zhang (first author) (2021). Hemodynamic Responses Link Individual Differences in Informational Masking to the Vicinity of Superior Temporal Gyrus. https://doi.org/10.1101/2020.08.21.261222
 - Association: confirmed (data statement: Dryad gxd2547m6 IsCitedBy doi:10.3389/fnins.2021.675326; paper says raw data available from the authors / deposit ReferencesAndLinks doi:10.5061 [...]; N: 14 participants in each of two fNIRS experiments (40 recruited incl. 11 behavioural pilot) / deposit 27 sub-* folders, 28 recordings (exp1 14, exp2 14); task: keyword detection in speech vs noise maskers (informational masking), experiments 1 and 2 / deposit TaskName exp1, exp2; device: TechEn CW6, 4 sources x 16 detectors, 690/830 nm, 50 Hz, 16 deep + 4 shallow channels / deposit 6 src, 16 det, 20 pairs, 690/830 nominal, 50 Hz; authors: Zhang M., Alamatsaz N., Ihlefeld A. (NJIT) / deposit Authors: Zhang, Min; Alamatsaz, Nima; Ihlefeld, Antje).
-- Match made by the facts lane against commit 618f722976bbe7eca1ae5628439806ebfdda8231; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit 618f722976bb of this dataset.
 - Licence of the copy used: CC-BY.
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
