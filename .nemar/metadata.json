@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS of informational masking in speech perception in adults (Zhang et al. 2021)",
-  "description": "Continuous-wave fNIRS recordings from adult listeners performing a keyword detection task in speech and noise maskers, used to study informational masking in speech perception. Two experiments (exp1, exp2) with 14 participants each were recorded with a TechEn CW6 system (690/830 nm, 50 Hz, 16 deep and 4 shallow channels). The data are a BIDS-NIRS (SNIRF) conversion of the public Dryad release that accompanies a study linking hemodynamic responses near the superior temporal gyrus to individual differences in informational masking.",
-  "methods_description": "fNIRS was recorded with a TechEn CW6 continuous-wave system using 6 sources and 16 detectors (20 source-detector pairs: 16 deep and 4 shallow) at 690 and 830 nm, sampled at 50 Hz. Participants performed keyword detection in speech versus noise maskers in two experiments. Events were derived from rising edges of analog trigger channels. Homer-format MATLAB files were converted to SNIRF without filtering or resampling.",
+  "title": "fNIRS of informational masking by speech or noise maskers in normal-hearing young adults (Zhang et al. 2021)",
+  "description": "This dataset contains continuous-wave fNIRS recordings from normal-hearing young adults performing a keyword detection task in the presence of speech or noise maskers, used to study informational masking. Two experiments were recorded with a TechEn CW6 system using 16 deep and 4 shallow source-detector channels at 690 and 830 nm. The data support investigation of hemodynamic correlates of individual differences in informational masking in the vicinity of the superior temporal gyrus. It is a BIDS-NIRS (SNIRF) conversion of a public Dryad release.",
+  "methods_description": "fNIRS was recorded with a TechEn CW6 continuous-wave system (4 sources, 16 detectors, 690/830 nm, 50 Hz sampling) with a custom cap. Participants performed keyword detection in speech or noise maskers across two experiments (14 participants each).",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -40,17 +40,13 @@
       "term": "speech perception"
     },
     {
+      "term": "auditory cortex"
+    },
+    {
       "term": "superior temporal gyrus"
     },
     {
-      "term": "Auditory Perception",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001307"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "hemodynamic response"
     }
   ],
   "related_identifiers": [
@@ -80,6 +76,16 @@
       "relation_type": "References"
     }
   ],
+  "funding_references": [
+    {
+      "funder_name": "National Institute on Deafness and Other Communication Disorders",
+      "award_number": "R01-DC019126"
+    },
+    {
+      "funder_name": "NJACTS",
+      "award_number": "UL1TR003017"
+    }
+  ],
   "resource_type_general": "Dataset",
   "resource_type_specific": "fNIRS Dataset",
   "modalities": [
@@ -100,15 +106,5 @@
     ".tsv",
     ".txt"
   ],
-  "funding_references": [
-    {
-      "funder_name": "National Institute on Deafness and Other Communication Disorders",
-      "award_number": "R01-DC019126"
-    },
-    {
-      "funder_name": "NJACTS",
-      "award_number": "UL1TR003017"
-    }
-  ],
-  "source_hash": "e8537fee8523eecd13500d7e34241c21b611a91778d56a82761b1edbcb1bcb60"
+  "source_hash": "0c41718e169602b91bd36ff19d57003f25d75984e7c1d08f14776dea7ae0644f"
 }
