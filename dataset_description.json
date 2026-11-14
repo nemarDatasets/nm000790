@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS of informational masking in speech perception in adults (Zhang et al. 2021)",
+  "Name": "fNIRS of informational masking by speech or noise maskers in normal-hearing young adults (Zhang et al. 2021)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC0-1.0",
@@ -18,7 +18,7 @@
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "fc1fc6c232",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "CodeURL": "https://github.com/nemarDatasets/nm000790/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
     }
   ],

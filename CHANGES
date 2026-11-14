@@ -1,3 +1,8 @@
+1.0.7
+  - Name changed to "fNIRS of informational masking by speech or noise maskers in normal-hearing young adults (Zhang et al. 2021)" (was "fNIRS of informational masking in speech perception in adults (Zhang et al. 2021)"); README title updated to match
+  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+  - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
+
 1.0.6
   - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 
