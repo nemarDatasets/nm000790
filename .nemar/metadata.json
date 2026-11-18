@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS of informational masking by speech or noise maskers in normal-hearing young adults (Zhang et al. 2021)",
-  "description": "This dataset contains continuous-wave fNIRS recordings from normal-hearing young adults performing a keyword detection task in the presence of speech or noise maskers, used to study informational masking. Two experiments were recorded with a TechEn CW6 system using 16 deep and 4 shallow source-detector channels at 690 and 830 nm. The data support investigation of hemodynamic correlates of individual differences in informational masking in the vicinity of the superior temporal gyrus. It is a BIDS-NIRS (SNIRF) conversion of a public Dryad release.",
-  "methods_description": "fNIRS was recorded with a TechEn CW6 continuous-wave system (4 sources, 16 detectors, 690/830 nm, 50 Hz sampling) with a custom cap. Participants performed keyword detection in speech or noise maskers across two experiments (14 participants each).",
+  "description": "This dataset contains continuous-wave fNIRS recordings from normal-hearing young adults performing a keyword detection task in the presence of speech or noise maskers, used to study informational masking. Two experiments (exp1, exp2) with 14 participants each were recorded over the temporal region with 16 deep and 4 shallow source-detector pairs. It is a BIDS-NIRS (SNIRF) conversion of the public Dryad release accompanying Zhang et al. (2021).",
+  "methods_description": "Recordings were made with a TechEn CW6 continuous-wave system (690 and 830 nm, 50 Hz sampling) with 4 sources and 16 detectors, yielding 16 deep and 4 shallow channels. Participants performed keyword detection in speech versus noise maskers. Events were derived from rising edges of analog trigger channels.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -73,7 +73,7 @@
     {
       "identifier": "10.1101/2020.08.21.261222",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     }
   ],
   "funding_references": [
@@ -106,5 +106,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "0c41718e169602b91bd36ff19d57003f25d75984e7c1d08f14776dea7ae0644f"
+  "source_hash": "32c29a683106ca133c2ad407f4614d7809ea86bdd0b206776591dadfc345d0be"
 }
