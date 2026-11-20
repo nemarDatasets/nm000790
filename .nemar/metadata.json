@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS of informational masking by speech or noise maskers in normal-hearing young adults (Zhang et al. 2021)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from normal-hearing young adults performing keyword detection in the presence of speech or noise maskers, used to study informational masking. The dataset contains 28 recordings from 27 subjects across two experiments, acquired with a continuous-wave TechEn CW6 system (690/830 nm, 50 Hz). It accompanies a study linking individual differences in informational masking to hemodynamic responses near the superior temporal gyrus, and is converted to BIDS-NIRS (SNIRF).",
-  "methods_description": "Continuous-wave fNIRS was recorded with a TechEn CW6 system using 4 sources and 16 detectors (16 deep and 4 shallow source-detector pairs) at 690 and 830 nm, sampled at 50 Hz. Participants performed a keyword detection task in speech versus noise maskers in two experiments. Events were derived from rising edges of analog trigger channels.",
+  "title": "Hemodynamic responses link individual differences in informational masking to the vicinity of superior temporal gyrus (fNIRS)",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from normal-hearing young adults performing keyword detection in the presence of speech or noise maskers. It was collected to examine how hemodynamic responses near the superior temporal gyrus relate to individual differences in informational masking. The BIDS-NIRS (SNIRF) copy covers 27 subjects and 28 recordings from two experiments (exp1, exp2).",
+  "methods_description": "Continuous-wave fNIRS was recorded with a TechEn CW6 system at 690 and 830 nm and a 50 Hz sampling rate. The probe had 4 sources and 16 detectors, giving 16 deep and 4 shallow source-detector pairs. Participants did a keyword detection task with speech or noise maskers across two experiments. Trigger events were extracted from the analog auxiliary channels.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -37,18 +37,16 @@
       "term": "informational masking"
     },
     {
-      "term": "speech perception"
-    },
-    {
       "term": "superior temporal gyrus"
     },
     {
-      "term": "auditory cognition"
+      "term": "speech perception"
     },
     {
-      "term": "Hearing",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D006309"
+      "term": "auditory attention"
+    },
+    {
+      "term": "Hemodynamic Phenomena"
     }
   ],
   "related_identifiers": [
@@ -106,7 +104,8 @@
     ".sh",
     ".snirf",
     ".tsv",
-    ".txt"
+    ".txt",
+    ".yml"
   ],
-  "source_hash": "95a20e4faf25bc160d8161a55b28d6660dc6ede8dc35b26c50a7daf8149be05e"
+  "source_hash": "f87cf04a4a26908e855e778abe8d14ad941c23d4846f4ef7a6bbd8f1a05d724e"
 }
