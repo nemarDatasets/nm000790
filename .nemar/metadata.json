@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Hemodynamic responses link individual differences in informational masking to the vicinity of superior temporal gyrus",
-  "description": "This dataset contains continuous-wave fNIRS recordings from normal-hearing young adults performing keyword detection in the presence of speech or noise maskers, to study informational masking. Two experiments (exp1, exp2) were recorded with 16 deep and 4 shallow source-detector channels over the region of the superior temporal gyrus. The release is a BIDS-NIRS (SNIRF) conversion of the public Dryad deposit, with 28 recordings from 27 subjects.",
-  "methods_description": "fNIRS data were recorded with a TechEn CW6 system (4 sources, 16 detectors, 690/830 nm, 50 Hz sampling) with a custom cap. Listeners detected keywords in speech versus noise maskers across two experiments. Events were derived from the rising edges of analog trigger channels. The Homer-format files were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from normal-hearing young adults performing keyword detection in the presence of speech or noise maskers. It was collected to examine how hemodynamic responses near the superior temporal gyrus relate to individual differences in informational masking. The data comprise 28 recordings from 27 subjects across two experiments (exp1, exp2), converted to BIDS-NIRS (SNIRF) from the public Dryad release.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a TechEn CW6 system (690 and 830 nm, 50 Hz) using 4 sources and 16 detectors, giving 16 deep and 4 shallow source-detector pairs. Participants detected keywords in speech or noise maskers in two experiments. Events were derived from rising edges of analog trigger channels.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -73,7 +73,7 @@
     {
       "identifier": "10.1101/2020.08.21.261222",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     }
   ],
   "funding_references": [
@@ -105,5 +105,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "a8ec7e3cf3014fbeee26238a27e78ec44689f0cd6b8792ef8422e95916bee444"
+  "source_hash": "b9edf36b7bad57a3cab6e54f8e3270ddabc7b8e74598e496a42767bfbf2305a1"
 }
