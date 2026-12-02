@@ -10,6 +10,11 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 
 Suppressing unwanted background sound is crucial for aural communication. A particularly disruptive type of background sound, informational masking (IM), often interferes in social settings. However, IM mechanisms are incompletely understood. At present, IM is identified operationally: when a [...]
 
+
+## Citation and contact
+
+Zhang, Min, Alamatsaz, Nima, Ihlefeld, Antje. "Hemodynamic responses link individual differences in informational masking to the vicinity of superior temporal gyrus". https://datadryad.org/dataset/doi:10.5061/dryad.gxd2547m6. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 
 - Repository: dryad (dryad:10.5061/dryad.gxd2547m6)
@@ -19,6 +24,17 @@ Suppressing unwanted background sound is crucial for aural communication. A part
 - Publication year: 2021
 - Licence stated by the source: CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/legalcode)
 - Associated paper: doi:10.3389/fnins.2021.675326 (Hemodynamic Responses Link Individual Differences in Informational Masking to the Vicinity of Superior Temporal Gyrus) [paper link (confirmed, repo;reverse;title)]
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC0-1.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: The studies involving human participants were reviewed and approved by Institutional Review Board of the New Jersey Institute of Technology..
+
+
+## At a glance
+
+- 27 participant(s); 28 SNIRF recording(s); task(s): exp1, exp2; device (sidecar): TechEn CW6; sampling 50.0 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 
@@ -59,7 +75,6 @@ Suppressing unwanted background sound is crucial for aural communication. A part
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 5 outlier recordings.
-- sourcedata/paper/10.3389_fnins.2021.675326.pdf: open-access PDF of the paper (CC-BY).
 
 ## Paper and verification
 

@@ -1,3 +1,11 @@
+1.0.14 2026-12-02
+  - Enrichment: SourceDatasets DOI bare.
+  - Enrichment: README citation section.
+  - Enrichment: README licence/ethics status.
+  - Enrichment: README at-a-glance.
+  - Enrichment: removed stale file reference sourcedata/paper/10.3389_fnins.2021.675326.pdf from README.
+  - Version in dataset_description.json set to 1.0.14 (was 1.0.13).
+
 1.0.13 2026-11-29
   - README title set to the dataset Name "Hemodynamic responses link individual differences in informational masking to the vicinity of superior temporal gyrus" (it was "fNIRS of informational masking by speech or noise maskers in normal-hearing young adults (Zhang et al. 2021)").
   - Version in dataset_description.json set to 1.0.13 (was 1.0.12).
