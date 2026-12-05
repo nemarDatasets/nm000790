@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Hemodynamic responses link individual differences in informational masking to the vicinity of superior temporal gyrus",
-  "description": "This dataset contains continuous-wave fNIRS recordings from normal-hearing young adults performing a keyword detection task in the presence of speech or noise maskers, in order to study informational masking. The recordings link individual differences in informational masking to hemodynamic responses in the vicinity of the superior temporal gyrus. It is a BIDS-NIRS (SNIRF) conversion of the public Dryad release, covering two experiments with 27 participants and 28 recordings.",
-  "methods_description": "fNIRS data were acquired with a TechEn CW6 system at 50 Hz, using 690 and 830 nm wavelengths. The probe had 4 sources and 16 detectors, giving 16 deep and 4 shallow source-detector pairs. Participants performed keyword detection in speech versus noise maskers in two experiments (exp1, exp2). Homer-format files were converted to SNIRF without filtering or resampling.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from normal-hearing young adults performing keyword detection in speech or noise maskers, used to study informational masking. The study links individual differences in informational masking to hemodynamic responses near the superior temporal gyrus. This is a BIDS-NIRS (SNIRF) conversion of the public Dryad release, covering two experiments with 27 participants and 28 recordings.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a TechEn CW6 system (690/830 nm, 50 Hz sampling) using 4 sources and 16 detectors, giving 16 deep and 4 shallow source-detector channels. Participants performed a keyword detection task with speech or noise maskers in two experiments. Events were derived from analog trigger rows.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -40,10 +40,10 @@
       "term": "superior temporal gyrus"
     },
     {
-      "term": "auditory perception"
+      "term": "speech perception"
     },
     {
-      "term": "speech in noise"
+      "term": "auditory masking"
     },
     {
       "term": "hemodynamic response"
@@ -73,7 +73,7 @@
     {
       "identifier": "10.1101/2020.08.21.261222",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     }
   ],
   "funding_references": [
@@ -104,5 +104,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "7f74e16b97fb41af58cc1031084b5c4b01617e03b9bde256b3ddf15d901f4a48"
+  "source_hash": "06d03914ba23c17d0e3fa7831ba3a71fa144f99470c2f7184b7025da951d84f4"
 }
