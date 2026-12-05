@@ -1,12 +1,12 @@
-# sourcedata of this private NEMAR copy
+# sourcedata of this NEMAR deposit
 
-## dryad_10.5061_dryad.gxd2547m6/: the original release, exactly as downloaded
+## dryad_10.5061_dryad.gxd2547m6/: the original release, as released by the source, except for the files listed as left out
 
 - Source: dryad dryad:10.5061/dryad.gxd2547m6, DOI https://doi.org/10.5061/dryad.gxd2547m6, URL https://datadryad.org/dataset/doi:10.5061/dryad.gxd2547m6
 - Title (repository metadata): Hemodynamic responses link individual differences in informational masking to the vicinity of superior temporal gyrus
 - Retrieved: 2026-11-04T11:34:10Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
 - Licence stated by the source: CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/legalcode); see LICENCE-source.txt.
-- Files: 2 of 4 original files (9,936 of 2,315,892,197 bytes), same relative paths as released. Archives are kept as released (not unpacked).
+- Files: 2 of 4 original files (9,936 of 2,315,892,197 bytes), same relative paths as released.
 - Checksums: dryad_10.5061_dryad.gxd2547m6/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_sha256_match": 4}.
 - Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 6 files) are not part of the release and are not included.
 
@@ -25,3 +25,7 @@ Every original file was screened (archives and office files member by member, HD
 ## Changes in version 1.0.12 (2026-11-29)
 
 Files under sourcedata/ were edited for the identifier screen; see CHANGES 1.0.12 for the list. The upstream record (SourceDatasets) still holds the original files.
+
+## Source files not included in this release
+
+The original upstream files that the BIDS conversion was made from (2 x .rar) are not part of this release; only the converted BIDS data are. The exact upstream source is cited in SourceDatasets and in the Source section above.

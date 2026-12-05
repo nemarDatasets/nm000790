@@ -28,7 +28,7 @@ Zhang, Min, Alamatsaz, Nima, Ihlefeld, Antje. "Hemodynamic responses link indivi
 
 ## Licence and ethics status (2026-12-01)
 
-- Licence recorded for this deposit: CC0-1.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC0-1.0 (matching the open licence stated by the source record).
 - Ethics approvals recorded in dataset_description.json: The studies involving human participants were reviewed and approved by Institutional Review Board of the New Jersey Institute of Technology..
 
 
@@ -71,7 +71,7 @@ Zhang, Min, Alamatsaz, Nima, Ihlefeld, Antje. "Hemodynamic responses link indivi
 
 ## Source data, code and quality checks (version 1.0.1)
 
-- sourcedata/dryad_10.5061_dryad.gxd2547m6/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- sourcedata/dryad_10.5061_dryad.gxd2547m6/: the original release files as released by the source, except for the files listed as left out (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 5 outlier recordings.
@@ -94,3 +94,7 @@ Zhang, Min, Alamatsaz, Nima, Ihlefeld, Antje. "Hemodynamic responses link indivi
 - Paper/report check, placement.n_channels: the preprint states 16 (doi:10.1101/2020.08.21.261222, 4. Methods and Materials > 4.10. Signal Processing of the fNIRS Traces, paragraph 116); the deposited data show 20 (match note: 16 deep + 4 shallow reference channels (20 in total)). The data were kept as released (raw data are the reference).
 - Paper/report check, participants.n: the preprint states experiment_1: 14; experiment_2: 14 (doi:10.1101/2020.08.21.261222, 4. Methods and Materials > 4.1. Participants, paragraph 97); the deposited data show 27 (match note: 14 per fNIRS experiment; 40 listeners recruited in total including 11 behavioural-pilot participants; overlap between the two fNIRS groups not stated (deposit: 27 subjects, 28 recordings)). The data were kept as released (raw data are the reference).
 - Signal scale (OmniNIRS deposit check, 2026-11-12): converted to haemoglobin with the stored source-detector distance (30 mm; MNE-Python 1.13: optical_density, then beer_lambert_law with ppf 6; 0.01 Hz high-pass), the median per-channel HbO SD is 9.08 µM over 28 of 28 recordings (1.23-11.3 µM, 10th-90th percentile), larger than in most fNIRS datasets of this collection (0.05-5 µM). The data type (raw CW light intensity), the distances and their unit are those of the converted source files, so no unit was changed; the values are kept as released.
+
+## Source files not included in this release
+
+The original upstream files that the BIDS conversion was made from (2 x .rar) are not part of this release; only the converted BIDS data are. The exact upstream source is cited in SourceDatasets and in the Source section above.
