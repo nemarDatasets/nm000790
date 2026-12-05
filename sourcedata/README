@@ -19,7 +19,7 @@ Every original file was screened (archives and office files member by member, HD
 
 ## paper/
 
-- 10.3389_fnins.2021.675326.pdf: Hemodynamic Responses Link Individual Differences in Informational Masking to the Vicinity of Superior Temporal Gyrus (https://doi.org/10.3389/fnins.2021.675326), publishedVersion, licence CC-BY; licence statement and source in paper/LICENSE.txt.
+- 10.1101_20200821.261222.txt: plain text of the open-access preprint of the associated paper (https://doi.org/10.1101/2020.08.21.261222), licence CC-BY; licence statement in paper/LICENSE.txt. The PDF of the published version (https://doi.org/10.3389/fnins.2021.675326) was removed in version 1.0.12 and is not included; the paper stays cited by DOI.
 
 
 ## Changes in version 1.0.12 (2026-11-29)
