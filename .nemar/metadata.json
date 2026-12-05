@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Hemodynamic responses link individual differences in informational masking to the vicinity of superior temporal gyrus",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from normal-hearing young adults performing keyword detection in the presence of speech or noise maskers, probing informational masking. It comprises two experiments (exp1, exp2) with 27 subjects and 28 recordings acquired with a TechEn CW6 system at 50 Hz. The data are a BIDS-NIRS (SNIRF) conversion of a public Dryad release, linking hemodynamic responses to individual differences in informational masking near the superior temporal gyrus.",
-  "methods_description": "fNIRS was recorded with a TechEn CW6 system (6 sources, 16 detectors, 690/830 nm, 50 Hz), giving 16 deep and 4 shallow source-detector channels. Participants performed a keyword detection task with speech or noise maskers across two experiments. Homer-format MATLAB files were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains continuous-wave fNIRS recordings from normal-hearing young adults performing a keyword detection task in the presence of speech or noise maskers, in order to study informational masking. The recordings link individual differences in informational masking to hemodynamic responses in the vicinity of the superior temporal gyrus. It is a BIDS-NIRS (SNIRF) conversion of the public Dryad release, covering two experiments with 27 participants and 28 recordings.",
+  "methods_description": "fNIRS data were acquired with a TechEn CW6 system at 50 Hz, using 690 and 830 nm wavelengths. The probe had 4 sources and 16 detectors, giving 16 deep and 4 shallow source-detector pairs. Participants performed keyword detection in speech versus noise maskers in two experiments (exp1, exp2). Homer-format files were converted to SNIRF without filtering or resampling.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -104,5 +104,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "4b5857fda187a7bc476a6a85084a7192cf9b75033a72f99a11893d800e823ad4"
+  "source_hash": "7f74e16b97fb41af58cc1031084b5c4b01617e03b9bde256b3ddf15d901f4a48"
 }
