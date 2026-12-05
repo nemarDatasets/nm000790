@@ -6,7 +6,7 @@
 - Title (repository metadata): Hemodynamic responses link individual differences in informational masking to the vicinity of superior temporal gyrus
 - Retrieved: 2026-11-04T11:34:10Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
 - Licence stated by the source: CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/legalcode); see LICENCE-source.txt.
-- Files: 2 of 4 original files (9,936 of 2,315,892,197 bytes), same relative paths as released.
+- Files: none of the 4 original files is included. The two large raw-data archives (2,315,882,261 bytes) were left out by the privacy screen (EXCLUDED.tsv); the two small R model-output archives (9,936 bytes, listed in MANIFEST.tsv) were removed in version 1.0.15 because they are redundant with the converted recordings and the screen cannot read RAR archives.
 - Checksums: dryad_10.5061_dryad.gxd2547m6/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_sha256_match": 4}.
 - Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 6 files) are not part of the release and are not included.
 

@@ -1,3 +1,7 @@
+1.0.17 2026-12-05
+  - removed 1 leftover statement(s) that said a paper PDF is included (it was removed in version 1.0.12).
+  - Version in dataset_description.json set to 1.0.17 (was 1.0.16).
+
 1.0.16 2026-12-05
   - removed 3 leftover statement(s) that said a paper PDF is included (it was removed in version 1.0.12).
   - Version in dataset_description.json set to 1.0.16 (was 1.0.15).
